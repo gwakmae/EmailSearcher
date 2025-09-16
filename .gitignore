@@ -1,0 +1,113 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+*.log
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio Code
+.vscode/
+.history/
+
+# Rider / ReSharper / JetBrains
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.[Rr]e[Ss]harper
+resharper-host/
+JetBrains.ReSharper.*
+
+# NuGet
+packages/
+*.nupkg
+# allow committed package icons if needed
+!**/msgreadericon.jpg
+# If using global packages cache, keep ignored
+# (NuGet v3 uses %userprofile%\.nuget\packages)
+
+# Windows / OS junk
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.cache
+*.svclog
+
+# MSBuild / Publish
+*.publishsettings
+*.pubxml
+*.pubxml.user
+pubxml/
+app.publish/
+PublishProfiles/
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+
+# Tools
+/.sonarqube/
+.nuget/
+.ncrunch*
+*.ncrunchsolution
+*.ncrunchproject
+
+# Rider caches
+/.idea/
+ /out/
+
+# Local settings
+*.config.user
+
+# Office / Outlook interop generated files (just in case)
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+
+# Lucene index and app-generated artifacts
+LuceneIndex/
+**/LuceneIndex/
+**/config.txt
+
+# App data caches (if any future additions)
+EmailSearcher/EmailSearcher/IndexCache/
+EmailSearcher/EmailSearcher/Cache/
+
+# Ignore package restore analyzers copied locally (path from csproj)
+EmailSearcher/packages/
+**/packages/
+**/analyzers/*
+
+# VS auto-generated resources cache
+*.resources
+*.resources.dll
+
+# ResX code-behind (if auto-generated outside source)
+# (Comment out if you intentionally commit them)
+# *.Designer.cs (keep tracked since WinForms uses them)
